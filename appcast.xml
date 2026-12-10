@@ -6,6 +6,18 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.7</title>
+      <pubDate>Thu, 10 Dec 2026 19:56:48 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.18.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Fixed</h3>
+<ul><li>Back Up no longer offers files from a drive that isn't connected: they're shown as waiting for it ("SBehnke isn't connected: 201 files (6.09 GB) wait for it"), and Back Up Now stays off when nothing else is left to copy.</li><li>A file planned as moved on the NAS whose namesake there turns out to be a different file is now copied. It was skipped "until a rescan", but every plan matched the same pair again, so it was never backed up (two settings files on 2026-12-10).</li><li>A file skipped because its drive was offline names the drive, not an internal id, and the summary no longer ends with two full stops.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.7/Storage-Automator-0.18.7.zip" type="application/octet-stream" sparkle:edSignature="29D4xT0rj2hFIM+NT5P73mnzUPgydyDMFFgZoL3IcH3SQAVzAXyXxjX4YDzg/9BwrDzUdeHhwu1ega9IbiA+CA==" length="11683483" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.6</title>
       <pubDate>Thu, 10 Dec 2026 18:47:07 +0000</pubDate>
       <sparkle:version>35</sparkle:version>
