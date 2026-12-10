@@ -6,6 +6,20 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.6</title>
+      <pubDate>Thu, 10 Dec 2026 18:47:07 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.18.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>Back Up checks much faster when "Back up from" names one drive: only that drive is read again, and only its shoots are checked on the NAS (Prograde: about 12 seconds, where checking every drive took about 2½ minutes). Choosing a drive in the menu checks it straight away. Checking all drives is quicker too, though still bound by how fast the NAS lists its files. The "Back up from" menu is there from the start, so one drive can be chosen without waiting for every drive's check.</li><li>"Sidecars" read as "settings files" in Back Up's confirmation, Clean Up and the merge sheet too.</li></ul>
+<h3>Fixed</h3>
+<ul><li>After a backup, Back Up checks again and says the drive is backed up. It used to keep showing what it had just copied, with Back Up Now still on.</li><li>A backup while the app read the whole NAS could lose track of what it had copied: the files were on the NAS, but Overview went on listing them as not backed up until the next check.</li><li>Overview's "not on the NAS yet" counts follow a Back Up check: they could show photos missing that the check had just found on the NAS.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.6/Storage-Automator-0.18.6.zip" type="application/octet-stream" sparkle:edSignature="6PRLDvKacReWsW6s8TKyC2onB1CmdTJfdi8P8JLTmLMVPrgnfPm0ovHL2p76Vh+ihcsAn0UmcrN0Kdl4W4IyDQ==" length="11670759" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.3</title>
       <pubDate>Thu, 10 Dec 2026 02:08:55 +0000</pubDate>
       <sparkle:version>32</sparkle:version>
