@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Storage Automator</title>
+    <link>https://sbehnke.github.io/storage-automator-releases/appcast.xml</link>
+    <description>Storage Automator updates</description>
+    <language>en</language>
+    <item>
+      <title>Storage Automator 0.18.1</title>
+      <pubDate>Thu, 10 Dec 2026 00:48:14 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.18.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>Copies given to other photographers carry the keys that check their license and their updates, ready for the first signed build. Nothing changes in the developer's own builds.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.1/Storage-Automator-0.18.1.zip" type="application/octet-stream" sparkle:edSignature="Usea3pyN2zcAZQVdP03+Urwy1myEVQfgBlBBxK3b//veYVQ7HQF63MeRD6tZHgQGPdyFU6kZYj5pNJQsyXHDBQ==" length="11628559" />
+    </item>
+  </channel>
+</rss>
