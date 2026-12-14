@@ -6,6 +6,18 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.13</title>
+      <pubDate>Mon, 14 Dec 2026 22:42:20 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.18.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>On Mac, All Photos opens faster on return visits. Search, sorting and filtering respond sooner, and the Shoots list updates only the totals that changed.</li><li>The Mac photo browser and viewer share drive checks. Thumbnail loading follows the direction of scrolling and backs off when memory or power is limited.</li><li>On iPhone and iPad, large shoots, collections and People load faster. Swiping through photos and rating a selection do less repeated work.</li><li>Photo Previews saves ratings and collection edits in the background while previous changes upload to iCloud.</li><li>An update's notes include the versions since the last published one, so fixes from versions that were never published on their own are listed too.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.13/Storage-Automator-0.18.13.zip" type="application/octet-stream" sparkle:edSignature="Vj+vGOh7/fs2/TI4xNNB8EMvrD7vkIbXn9WlugXMMPvWEJKNzZA4EwXKNsBbY7lM/U3O5J8MLIb6sdf0XBJHDQ==" length="11740339" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.12</title>
       <pubDate>Sun, 13 Dec 2026 17:40:55 +0000</pubDate>
       <sparkle:version>41</sparkle:version>
