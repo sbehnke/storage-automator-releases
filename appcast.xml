@@ -6,6 +6,18 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.15</title>
+      <pubDate>Tue, 15 Dec 2026 14:24:20 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.18.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>On Mac, visual search indexes previews and originals faster in the background. Gentle still works on one photo at a time, with a shorter pause between photos.</li><li>On Mac without a NAS, Library's Status menu no longer offers NAS-only filters, and a shoot's details no longer show a "Remove from" button that could never be used. Tooltips, Clean Up and Settings no longer mention a NAS you don't have.</li><li>Library's Copies column lists the backup drives a shoot is on, marked "not up to date" while Back Up still has files of it to copy.</li><li>Health counts a cloud backup (such as Backblaze) as one more copy, kept offsite, of every photo with a good copy on a working drive, once you say you have one, on Overview or in Health's rules. Removing a drive's copy never relies on it.</li><li>Settings shows Conversions and Tools only with a NAS (where Save Space uses them), the Phocus check only when the library has FFF files, and its maintenance buttons only with Show advanced details.</li><li>Back Up's Checking copies card is one line, and Offsite Copy's setup notes are under "How it works".</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.15/Storage-Automator-0.18.15.zip" type="application/octet-stream" sparkle:edSignature="1uvF85OBtkBeunM3ygfD1kHkYgViD3vEwDssYTmgiPIA0EZlQPAtIRult7toyNxB3jqLrEETL+nVmioRzDhPCQ==" length="11755461" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.14</title>
       <pubDate>Tue, 15 Dec 2026 03:38:11 +0000</pubDate>
       <sparkle:version>43</sparkle:version>
