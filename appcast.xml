@@ -6,6 +6,18 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.16</title>
+      <pubDate>Tue, 15 Dec 2026 19:41:44 +0000</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.18.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Added</h3>
+<ul><li>On Mac, iPhone and iPad, filter photos by Color, Black &amp; White, Neutral B&amp;W or Toned. Black &amp; White includes toned prints. Your Mac checks existing photos in the background.</li><li>On Mac, right-click a photo, in the grid or the viewer, to correct its tone or return to Automatic (also under Viewer Tools). One per Capture can favor a color or B&amp;W edit, and the viewer labels versions so you can tell them apart.</li><li>On Mac, right-click a folder in a shoot's Contents to reveal it in Finder, on each connected drive that has it.</li><li>On Mac, photos that carry Content Credentials show them in the info panel: whether they're intact, who signed them, with which app and when, and what was done to them. A photo changed after signing says so. Photos without them look the same as before.</li><li>On Mac, Settings › Content Credentials can add your credentials to photos you upload to beautiphoto Roll: your name as author, Storage Automator, and the date. Off until you turn it on. The copy that's uploaded is signed; your originals never change. For now the identity is self-signed, so other apps show the photo as intact but from a signer they don't recognize.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.16/Storage-Automator-0.18.16.zip" type="application/octet-stream" sparkle:edSignature="98iaQ6sXQ/VBoWZzG2POPvSUa0wcdS3BA3TNmNe06fxeTEfhlbmEqYA2o2CHdTQPcBeb7M1h8cUHtbl3Ym0/Bg==" length="30748153" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.15</title>
       <pubDate>Tue, 15 Dec 2026 14:24:20 +0000</pubDate>
       <sparkle:version>44</sparkle:version>
