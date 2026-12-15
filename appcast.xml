@@ -6,6 +6,20 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.18.14</title>
+      <pubDate>Tue, 15 Dec 2026 03:38:11 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.18.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>On Mac, All Photos opens faster after a scan finds new photos. Searching the whole library and filtering by star rating also return results sooner.</li></ul>
+<h3>Fixed</h3>
+<ul><li>A reel saved by a newer version of the app is listed by its name as needing a newer version, instead of as a damaged reel. An older version never opens, changes or deletes it.</li><li>Moving photos, shoots or leftover files to the Trash counts a NAS copy as moved only once it shows up in the NAS recycle bin. Copies the NAS hasn't listed there yet are reported apart, to check again in Finalize, instead of as files that couldn't be moved. Delete Shoot no longer reports this as a problem.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.18.14/Storage-Automator-0.18.14.zip" type="application/octet-stream" sparkle:edSignature="+lqpQm4NnnRMOiAG2OpEMNxfjqj/bRTETNctlZ2TJAWsrn6bIDVHQWCMcyfhl1MjEuX+FLqyGp4WK5FlvxKVDg==" length="11749505" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.13</title>
       <pubDate>Mon, 14 Dec 2026 22:42:20 +0000</pubDate>
       <sparkle:version>42</sparkle:version>
