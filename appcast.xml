@@ -6,6 +6,23 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.19.2</title>
+      <pubDate>Wed, 16 Dec 2026 17:12:18 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.19.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Also includes 0.19.0 to 0.19.1, which were not released on their own.</p>
+<h3>Fixed</h3>
+<ul><li>The album editor now checks every placed photo for people in the background, not just the spreads you visit, and shows its crop warnings next to how many photos were checked (for example “0 warnings · all 23 checked”). Suggest New Sequence checks every photo it places before showing the proposal, and the proof export says what the checks covered. Photos where no people were found are counted separately, as crops to review.</li><li>The album editor opens full size from Photos and can be resized, but no smaller than its controls need. In 0.19.0 it could open small or be dragged small enough to cut them off.</li></ul>
+<h3>Added</h3>
+<ul><li>Arrange Frames in the album editor: drag a photo's frame to move it, drag its edges or corners to resize, or type its position and size in inches. Frames snap to page centers, margins, the fold and each other (Option places freely, Shift keeps proportions), and arrow keys nudge. The arrangement stays when you replace a photo, restyle or suggest a new sequence, and the proof matches it. The album editor window can now be resized.</li><li>In Photos on Mac, choose an album length and draft spreads from picks, ratings and similar photos. Arrange spreads, save and reopen the project, and export a PDF proof. In Photo Previews, Open Album Proof lets you swipe through the spreads without connecting a library.</li><li>Albums can be Classic (white) or Cinematic Noir (black), with a white, black, charcoal or custom background. New layouts include full pages, whole photos at their own proportions, and a large photo beside a smaller one. Try Another Layout suggests alternatives for the same photos. Click a frame to drag, zoom, fit or fill it, or use Frame Subject to keep faces clear of the fold and trim. Undo covers every change.</li><li>In the album editor, a filmstrip shows every spread: click to jump, drag to reorder. An Unused Photos tray suggests replacements with a short reason; drag one onto a frame or click it. Suggest New Sequence proposes photos and layouts together, including panoramas at the opening, middle and close when a face is clear of the fold, and shows the change beside the current book before you apply it. A new companion layout gives the supporting photo more presence.</li><li>Albums can now give a landscape two thirds of the spread across the fold, beside a portrait, two details or open background, on either side. New Album and Suggest New Sequence check landscapes from every scene for people first, and only cross the fold when a face is clear of it. A visual layout picker shows every layout with its real crop and why it is or isn't suggested.</li><li>Album drafts keep alternate frames of one pose off the same spread, space out images across the fold, move on from a scene after a few spreads and vary the opening, middle and close. A portrait whose hands frame the face can become a chest-up panorama at those highlights.</li><li>Two-thirds album layouts inside the page margins, chosen when a hand or face would sit at the trim edge to edge. Unused Photos ranks photos for the whole spread, names a layout that suits each one, marks the best fit and previews a photo in its frame on hover or with the arrow keys; frames choose photos from thumbnails. Missing color treatments are measured before planning.</li></ul>
+<h3>Changed</h3>
+<ul><li>On Mac, tone checks can continue on your SSD while the NAS is busy. Gentle spends less time waiting between photos when originals are slow to open.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/sbehnke/storage-automator-releases/releases/download/v0.19.2/Storage-Automator-0.19.2.zip" type="application/octet-stream" sparkle:edSignature="f+sxwRMSQy9b91rlB4emIcG6MGCVpHRZP7tRZO0/VjC2DXaifvax+wncpBqjXJYPudLBGpupQFnGEe7R6m3dCw==" length="31486613" />
+    </item>
+    <item>
       <title>Storage Automator 0.18.16</title>
       <pubDate>Tue, 15 Dec 2026 19:41:44 +0000</pubDate>
       <sparkle:version>45</sparkle:version>
