@@ -6,6 +6,20 @@
     <description>Storage Automator updates</description>
     <language>en</language>
     <item>
+      <title>Storage Automator 0.20.1</title>
+      <pubDate>Sat, 19 Dec 2026 02:15:01 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.20.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Changed</h3>
+<ul><li>Updates now come from updates.moat.dev. This update switches over by itself.</li></ul>
+<h3>Fixed</h3>
+<ul><li>Closing the main window while the library was refreshing no longer shows “Could not read the inventory: CancellationError()”. The refresh now finishes.</li><li>Photos changed in Finder while an earlier change was still being read are no longer missed until the next scan.</li><li>Photos whose only copy is on a disconnected drive no longer count as failed previews on every run. Activity says how many are waiting, and they're built once the drive is back.</li></ul>
+      ]]></description>
+      <enclosure url="https://updates.moat.dev/Storage-Automator-0.20.1.zip" type="application/octet-stream" sparkle:edSignature="NLJ9PgazSTmF58atOlUjDeXanR5vqyX4+DTjgFjNr9B/ZAUZAirSZnvl/tt1SYzvvDyAA9B9DYcL1M7N+yZsBw==" length="31549060" />
+    </item>
+    <item>
       <title>Storage Automator 0.20.0</title>
       <pubDate>Wed, 16 Dec 2026 22:34:43 +0000</pubDate>
       <sparkle:version>49</sparkle:version>
